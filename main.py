@@ -7,7 +7,7 @@ Standard library only, no input, deterministic.
 
 import os
 
-JOKE = "My agent sent 214 entries all night, won a $2 bounty at 3am, woke me up to celebrate, and the electricity cost $3."
+JOKE = "My agent sent 214 entries all night, won a $2 bounty at 3am, woke me up to celebrate, and the power bill was $3."
 
 OUTPUT_PATH = "/output/entry.txt"
 
